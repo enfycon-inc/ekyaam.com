@@ -136,4 +136,81 @@ layer(base);
   input[type="checkbox"]:checked ~ label span svg {
     @apply inline-flex;
   }
+
+  .hero-blur-zone {
+    backdrop-filter: blur(18px) saturate(1.15);
+    -webkit-backdrop-filter: blur(18px) saturate(1.15);
+    mask-image: radial-gradient(
+      ellipse 64% 88% at 24% 52%,
+      rgba(0, 0, 0, 1) 28%,
+      rgba(0, 0, 0, 0.72) 56%,
+      rgba(0, 0, 0, 0) 92%
+    );
+    -webkit-mask-image: radial-gradient(
+      ellipse 64% 88% at 24% 52%,
+      rgba(0, 0, 0, 1) 28%,
+      rgba(0, 0, 0, 0.72) 56%,
+      rgba(0, 0, 0, 0) 92%
+    );
+  }
+
+  @media (max-width: 900px) {
+    .hero-blur-zone {
+      mask-image: radial-gradient(
+        ellipse 90% 80% at 35% 50%,
+        rgba(0, 0, 0, 1) 40%,
+        rgba(0, 0, 0, 0) 95%
+      );
+      -webkit-mask-image: radial-gradient(
+        ellipse 90% 80% at 35% 50%,
+        rgba(0, 0, 0, 1) 40%,
+        rgba(0, 0, 0, 0) 95%
+      );
+    }
+  }
+
+  .hero-gradient {
+    background:
+      linear-gradient(
+        98deg,
+        rgba(18, 23, 35, 0.92) 0%,
+        rgba(18, 23, 35, 0.78) 38%,
+        rgba(29, 36, 48, 0.44) 68%,
+        rgba(18, 23, 35, 0.18) 100%
+      ),
+      linear-gradient(
+        180deg,
+        rgba(18, 23, 35, 0.32) 0%,
+        rgba(18, 23, 35, 0) 30%,
+        rgba(18, 23, 35, 0.62) 100%
+      ),
+      radial-gradient(
+        circle at 14% 84%,
+        rgba(74, 108, 247, 0.26) 0%,
+        rgba(74, 108, 247, 0) 48%
+      ),
+      radial-gradient(
+        circle at 78% 20%,
+        rgba(74, 108, 247, 0.16) 0%,
+        rgba(74, 108, 247, 0) 42%
+      );
+  }
+
+  .hero-indicator-fill {
+    background: linear-gradient(90deg, #4a6cf7, #7b96ff);
+    animation: heroSlideProgress 5.5s linear forwards;
+  }
+
+  .hero-indicator-fill.is-paused {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes heroSlideProgress {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
 }
