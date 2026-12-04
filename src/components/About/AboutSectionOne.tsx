@@ -24,8 +24,8 @@ const AboutSectionOne = () => {
           <div className="-mx-4 flex flex-wrap items-center">
             <div className="w-full px-4 lg:w-1/2">
               <SectionTitle
-                title="Crafted for Startup, SaaS and Business Sites."
-                paragraph="The main ‘thrust’ is to focus on educating attendees on how to best protect highly vulnerable business applications with interactive panel discussions and roundtables."
+                title="Built Exclusively for Indian Technology Hiring."
+                paragraph="Ekyaam Technology partners with engineering leaders, GCCs, and growing tech enterprises across India to close critical consultant and direct-hire roles faster—combining deep technical screening with disciplined RPO execution."
                 mb="44px"
               />
 
@@ -35,15 +35,15 @@ const AboutSectionOne = () => {
               >
                 <div className="mx-[-12px] flex flex-wrap">
                   <div className="w-full px-3 sm:w-1/2 lg:w-full xl:w-1/2">
-                    <List text="Premium quality" />
-                    <List text="Tailwind CSS" />
-                    <List text="Use for lifetime" />
+                    <List text="Pan-India coverage" />
+                    <List text="Embedded RPO desk" />
+                    <List text="48–72 hr shortlists" />
                   </div>
 
                   <div className="w-full px-3 sm:w-1/2 lg:w-full xl:w-1/2">
-                    <List text="Next.js" />
-                    <List text="Rich documentation" />
-                    <List text="Developer friendly" />
+                    <List text="Technical vetting" />
+                    <List text="Notice-period focus" />
+                    <List text="Statutory compliance" />
                   </div>
                 </div>
               </div>

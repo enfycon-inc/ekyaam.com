@@ -1,40 +1,47 @@
-"use client";
-
-import { useTheme } from "next-themes";
-
 const NewsLatterBox = () => {
-  const { theme } = useTheme();
-
   return (
-    <div className="shadow-three dark:bg-gray-dark relative z-10 rounded-xs bg-white p-8 sm:p-11 lg:p-8 xl:p-11">
-      <h3 className="mb-4 text-2xl leading-tight font-bold text-black dark:text-white">
-        Subscribe to receive future updates
+    <div className="shadow-three relative z-10 rounded-xs bg-white p-8 sm:p-11 lg:p-8 xl:p-11">
+      <h3 className="mb-4 text-2xl leading-tight font-bold text-black">
+        India Hiring &amp; RPO Desk
       </h3>
-      <p className="border-body-color/25 text-body-color mb-11 border-b pb-11 text-base leading-relaxed dark:border-white/25">
-        Lorem ipsum dolor sited Sed ullam corper consectur adipiscing Mae ornare
-        massa quis lectus.
+      <p className="border-body-color/25 text-body-color mb-8 border-b pb-8 text-base leading-relaxed">
+        Supporting technology teams pan-India across Tier-1, Tier-2, on-site,
+        hybrid, and remote engineering environments.
       </p>
-      <div>
-        <input
-          type="text"
-          name="name"
-          placeholder="Enter your name"
-          className="border-stroke text-body-color focus:border-primary dark:text-body-color-dark dark:shadow-two dark:focus:border-primary mb-4 w-full rounded-xs border bg-[#f8f8f8] px-6 py-3 text-base outline-hidden dark:border-transparent dark:bg-[#2C303B] dark:focus:shadow-none"
-        />
-        <input
-          type="email"
-          name="email"
-          placeholder="Enter your email"
-          className="border-stroke text-body-color focus:border-primary dark:text-body-color-dark dark:shadow-two dark:focus:border-primary mb-4 w-full rounded-xs border bg-[#f8f8f8] px-6 py-3 text-base outline-hidden dark:border-transparent dark:bg-[#2C303B] dark:focus:shadow-none"
-        />
-        <input
-          type="submit"
-          value="Subscribe"
-          className="bg-primary shadow-submit hover:bg-primary/90 dark:shadow-submit-dark mb-5 flex w-full cursor-pointer items-center justify-center rounded-xs px-9 py-4 text-base font-medium text-white duration-300"
-        />
-        <p className="text-body-color dark:text-body-color-dark text-center text-base leading-relaxed">
-          No spam guaranteed, So please don’t send any spam mail.
-        </p>
+      <div className="space-y-6">
+        <div>
+          <p className="text-sm font-semibold uppercase tracking-wide text-primary">
+            Core Focus
+          </p>
+          <p className="mt-1 text-base font-medium text-black">
+            Indian Technical Consultant Hiring &amp; RPO
+          </p>
+        </div>
+        <div>
+          <p className="text-sm font-semibold uppercase tracking-wide text-primary">
+            Shortlist Turnaround
+          </p>
+          <p className="mt-1 text-base font-medium text-black">
+            48–72 Hours for Pre-Vetted Profiles
+          </p>
+        </div>
+        <div>
+          <p className="text-sm font-semibold uppercase tracking-wide text-primary">
+            Engagement Models
+          </p>
+          <p className="mt-1 text-base font-medium text-black">
+            IT Contract, Contract-to-Hire, Enterprise &amp; Project RPO,
+            Dedicated Tech Pods
+          </p>
+        </div>
+        <div>
+          <p className="text-sm font-semibold uppercase tracking-wide text-primary">
+            Compliance
+          </p>
+          <p className="mt-1 text-base font-medium text-black">
+            100% Indian Statutory Payroll (PF/ESI), GST &amp; BGV Ready
+          </p>
+        </div>
       </div>
 
       <div>
@@ -61,12 +68,12 @@ const NewsLatterBox = () => {
                 gradientUnits="userSpaceOnUse"
               >
                 <stop
-                  stopColor={theme === "light" ? "#4A6CF7" : "#fff"}
+                  stopColor="#4A6CF7"
                   stopOpacity="0.62"
                 />
                 <stop
                   offset="1"
-                  stopColor={theme === "light" ? "#4A6CF7" : "#fff"}
+                  stopColor="#4A6CF7"
                   stopOpacity="0"
                 />
               </linearGradient>
@@ -97,12 +104,12 @@ const NewsLatterBox = () => {
                 gradientUnits="userSpaceOnUse"
               >
                 <stop
-                  stopColor={theme === "light" ? "#4A6CF7" : "#fff"}
+                  stopColor="#4A6CF7"
                   stopOpacity="0.62"
                 />
                 <stop
                   offset="1"
-                  stopColor={theme === "light" ? "#4A6CF7" : "#fff"}
+                  stopColor="#4A6CF7"
                   stopOpacity="0"
                 />
               </linearGradient>
@@ -133,12 +140,12 @@ const NewsLatterBox = () => {
                 gradientUnits="userSpaceOnUse"
               >
                 <stop
-                  stopColor={theme === "light" ? "#4A6CF7" : "#fff"}
+                  stopColor="#4A6CF7"
                   stopOpacity="0.62"
                 />
                 <stop
                   offset="1"
-                  stopColor={theme === "light" ? "#4A6CF7" : "#fff"}
+                  stopColor="#4A6CF7"
                   stopOpacity="0"
                 />
               </linearGradient>
@@ -187,11 +194,11 @@ const NewsLatterBox = () => {
               >
                 <stop
                   offset="0.328125"
-                  stopColor={theme === "light" ? "#4A6CF7" : "#fff"}
+                  stopColor="#4A6CF7"
                 />
                 <stop
                   offset="1"
-                  stopColor={theme === "light" ? "#4A6CF7" : "#fff"}
+                  stopColor="#4A6CF7"
                   stopOpacity="0"
                 />
               </linearGradient>
@@ -205,11 +212,11 @@ const NewsLatterBox = () => {
               >
                 <stop
                   offset="0.328125"
-                  stopColor={theme === "light" ? "#4A6CF7" : "#fff"}
+                  stopColor="#4A6CF7"
                 />
                 <stop
                   offset="1"
-                  stopColor={theme === "light" ? "#4A6CF7" : "#fff"}
+                  stopColor="#4A6CF7"
                   stopOpacity="0"
                 />
               </linearGradient>
@@ -223,11 +230,11 @@ const NewsLatterBox = () => {
               >
                 <stop
                   offset="0.328125"
-                  stopColor={theme === "light" ? "#4A6CF7" : "#fff"}
+                  stopColor="#4A6CF7"
                 />
                 <stop
                   offset="1"
-                  stopColor={theme === "light" ? "#4A6CF7" : "#fff"}
+                  stopColor="#4A6CF7"
                   stopOpacity="0"
                 />
               </linearGradient>
@@ -241,11 +248,11 @@ const NewsLatterBox = () => {
               >
                 <stop
                   offset="0.328125"
-                  stopColor={theme === "light" ? "#4A6CF7" : "#fff"}
+                  stopColor="#4A6CF7"
                 />
                 <stop
                   offset="1"
-                  stopColor={theme === "light" ? "#4A6CF7" : "#fff"}
+                  stopColor="#4A6CF7"
                   stopOpacity="0"
                 />
               </linearGradient>

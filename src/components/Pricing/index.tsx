@@ -1,101 +1,55 @@
-"use client";
-import { useState } from "react";
 import SectionTitle from "../Common/SectionTitle";
 import OfferList from "./OfferList";
 import PricingBox from "./PricingBox";
 
 const Pricing = () => {
-  const [isMonthly, setIsMonthly] = useState(true);
-
   return (
-    <section id="pricing" className="relative z-10 py-16 md:py-20 lg:py-28">
+    <section
+      id="engagement-models"
+      className="bg-gray-light relative z-10 py-16 md:py-20 lg:py-28"
+    >
       <div className="container">
         <SectionTitle
-          title="Simple and Affordable Pricing"
-          paragraph="There are many variations of passages of Lorem Ipsum available but the majority have suffered alteration in some form."
+          title="Flexible Engagement Models"
+          paragraph="Choose technical consultant staffing, embedded Recruitment Process Outsourcing (RPO), or dedicated engineering pods tailored for pan-India hiring."
           center
           width="665px"
         />
 
-        <div className="w-full">
-          <div className="mb-8 flex justify-center md:mb-12 lg:mb-16">
-            <span
-              onClick={() => setIsMonthly(true)}
-              className={`${
-                isMonthly
-                  ? "pointer-events-none text-primary"
-                  : "text-dark dark:text-white"
-              } mr-4 cursor-pointer text-base font-semibold`}
-            >
-              Monthly
-            </span>
-            <div
-              onClick={() => setIsMonthly(!isMonthly)}
-              className="flex cursor-pointer items-center"
-            >
-              <div className="relative">
-                <div className="h-5 w-14 rounded-full bg-[#1D2144] shadow-inner"></div>
-                <div
-                  className={`${
-                    isMonthly ? "" : "translate-x-full"
-                  } shadow-switch-1 absolute left-0 top-[-4px] flex h-7 w-7 items-center justify-center rounded-full bg-primary transition`}
-                >
-                  <span className="active h-4 w-4 rounded-full bg-white"></span>
-                </div>
-              </div>
-            </div>
-            <span
-              onClick={() => setIsMonthly(false)}
-              className={`${
-                isMonthly
-                  ? "text-dark dark:text-white"
-                  : "pointer-events-none text-primary"
-              } ml-4 cursor-pointer text-base font-semibold`}
-            >
-              Yearly
-            </span>
-          </div>
-        </div>
-
         <div className="grid grid-cols-1 gap-x-8 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
           <PricingBox
-            packageName="Lite"
-            price={isMonthly ? "40" : "120"}
-            duration={isMonthly ? "mo" : "yr"}
-            subtitle="Lorem ipsum dolor sit amet adiscing elit Mauris egestas enim."
+            badge="Consultant Staffing"
+            packageName="Contract & C2H"
+            subtitle="Deploy pre-vetted Indian technology consultants quickly with optional permanent conversion."
           >
-            <OfferList text="All UI Components" status="active" />
-            <OfferList text="Use with Unlimited Projects" status="active" />
-            <OfferList text="Commercial Use" status="active" />
-            <OfferList text="Email Support" status="active" />
-            <OfferList text="Lifetime Access" status="inactive" />
-            <OfferList text="Free Lifetime Updates" status="inactive" />
+            <OfferList text="48–72 hour vetted shortlists" status="active" />
+            <OfferList text="On-site, hybrid & remote India" status="active" />
+            <OfferList text="PF, ESI & GST compliant payroll" status="active" />
+            <OfferList text="Flexible C2H absorption terms" status="active" />
+            <OfferList text="Background-verified onboarding" status="active" />
           </PricingBox>
           <PricingBox
-            packageName="Basic"
-            price={isMonthly ? "399" : "789"}
-            duration={isMonthly ? "mo" : "yr"}
-            subtitle="Lorem ipsum dolor sit amet adiscing elit Mauris egestas enim."
+            badge="Most Popular for Scale"
+            packageName="Enterprise & Project RPO"
+            subtitle="Dedicated Ekyaam recruiters embedded within your talent team for direct permanent hiring."
+            featured
           >
-            <OfferList text="All UI Components" status="active" />
-            <OfferList text="Use with Unlimited Projects" status="active" />
-            <OfferList text="Commercial Use" status="active" />
-            <OfferList text="Email Support" status="active" />
-            <OfferList text="Lifetime Access" status="active" />
-            <OfferList text="Free Lifetime Updates" status="inactive" />
+            <OfferList text="End-to-end hiring funnel ownership" status="active" />
+            <OfferList text="Technical screening under your brand" status="active" />
+            <OfferList text="Notice-period & offer-drop tracking" status="active" />
+            <OfferList text="Hiring velocity & SLA reporting" status="active" />
+            <OfferList text="Pan-India sprint & GCC scaling" status="active" />
           </PricingBox>
           <PricingBox
-            packageName="Plus"
-            price={isMonthly ? "589" : "999"}
-            duration={isMonthly ? "mo" : "yr"}
-            subtitle="Lorem ipsum dolor sit amet adiscing elit Mauris egestas enim."
+            badge="Managed Capacity"
+            packageName="Dedicated Tech Pods"
+            subtitle="Cross-functional engineering squads assembled across India for sustained product delivery."
           >
-            <OfferList text="All UI Components" status="active" />
-            <OfferList text="Use with Unlimited Projects" status="active" />
-            <OfferList text="Commercial Use" status="active" />
-            <OfferList text="Email Support" status="active" />
-            <OfferList text="Lifetime Access" status="active" />
-            <OfferList text="Free Lifetime Updates" status="active" />
+            <OfferList text="Full-stack, Cloud, Data & QA roles" status="active" />
+            <OfferList text="Coordinated multi-role onboarding" status="active" />
+            <OfferList text="Dedicated account & delivery lead" status="active" />
+            <OfferList text="Rapid replacement guarantee" status="active" />
+            <OfferList text="Pan-India Tier-1 & Tier-2 reach" status="active" />
           </PricingBox>
         </div>
       </div>
