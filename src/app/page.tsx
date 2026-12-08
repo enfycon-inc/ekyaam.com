@@ -4,13 +4,13 @@ import ScrollUp from "@/components/Common/ScrollUp";
 import Contact from "@/components/Contact";
 import Features from "@/components/Features";
 import Hero from "@/components/Hero";
-import Pricing from "@/components/Pricing";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Ekyaam Technology | Pan-India Technical Consultant Hiring & RPO Partner",
+  title:
+    "Ekyaam Technology | Software Development, Digital Marketing & RPO Partner",
   description:
-    "Ekyaam Technology is your strategic partner for pan-India technical consultant hiring, Contract-to-Hire (C2H), and Recruitment Process Outsourcing (RPO).",
+    "Ekyaam Technology is an Indian software company delivering custom software development, web & mobile engineering, digital marketing, IT staffing, and RPO services.",
 };
 
 export default function Home() {
@@ -21,7 +21,6 @@ export default function Home() {
       <Features />
       <AboutSectionOne />
       <AboutSectionTwo />
-      <Pricing />
       <Contact />
     </>
   );

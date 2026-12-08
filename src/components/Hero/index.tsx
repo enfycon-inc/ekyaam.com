@@ -20,39 +20,39 @@ const SLIDE_INTERVAL_MS = 5500;
 const heroSlides: HeroSlide[] = [
   {
     id: 1,
-    eyebrow: "Pan-India Technical Consultant Hiring",
-    headingPrefix: "Hire India’s Top ",
-    headingHighlight: "Tech Consultants",
-    headingSuffix: ", Faster.",
+    eyebrow: "Software Engineering & IT Services",
+    headingPrefix: "Reliable ",
+    headingHighlight: "Software Development",
+    headingSuffix: " Built for Scale.",
     description:
-      "Access pre-vetted full-stack, cloud, data, and AI consultants pan-India alongside embedded RPO execution—on-site, hybrid, or remote.",
+      "Ekyaam Technology designs and delivers custom web applications, mobile apps, cloud platforms, and enterprise software backed by dependable engineering support.",
     image: "/images/hero/hero-consulting.jpg",
     imageAlt:
-      "Indian software engineering consultants collaborating around laptops and architecture diagrams",
+      "Indian software engineers collaborating around laptops and system architecture diagrams",
   },
   {
     id: 2,
-    eyebrow: "Embedded Recruitment Process Outsourcing (RPO)",
-    headingPrefix: "Embedded ",
-    headingHighlight: "RPO Execution",
-    headingSuffix: " Built for Scale.",
+    eyebrow: "Digital Marketing & Growth Solutions",
+    headingPrefix: "Result-Driven ",
+    headingHighlight: "Digital Marketing",
+    headingSuffix: " & SEO.",
     description:
-      "Dedicated Ekyaam recruiters integrate directly with your hiring managers—owning sourcing, technical screening, interviews, and offer-to-join conversion.",
-    image: "/images/hero/hero-rpo.jpg",
+      "Grow qualified leads and brand authority through technical SEO, performance advertising, social media campaigns, and conversion-focused web experiences.",
+    image: "/images/hero/hero-pods.jpg",
     imageAlt:
-      "Indian technical recruitment specialists reviewing engineering candidate profiles with a hiring manager",
+      "Indian digital and technology team reviewing analytics and campaign performance together",
   },
   {
     id: 3,
-    eyebrow: "Dedicated Tech Pods & Indian Compliance",
-    headingPrefix: "Scalable ",
-    headingHighlight: "Engineering Pods",
-    headingSuffix: ", 100% Compliant.",
+    eyebrow: "IT Staffing & Embedded RPO Across India",
+    headingPrefix: "Pan-India ",
+    headingHighlight: "Tech Staffing & RPO",
+    headingSuffix: " Partner.",
     description:
-      "Deploy cross-functional squads anywhere in India with active notice-period tracking, PF/ESI statutory payroll, GST invoicing, and thorough background verification.",
-    image: "/images/hero/hero-pods.jpg",
+      "Scale your engineering teams across India with pre-vetted IT consultants, Contract-to-Hire specialists, and embedded Recruitment Process Outsourcing (RPO).",
+    image: "/images/hero/hero-rpo.jpg",
     imageAlt:
-      "Indian technology consulting squad collaborating across monitors in a modern workspace",
+      "Indian technical recruitment specialists reviewing engineering candidate profiles with a hiring manager",
   },
 ];
 
@@ -89,7 +89,7 @@ const Hero = () => {
       <div
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => setIsPaused(false)}
-        className="relative isolate flex h-[600px] w-full items-center overflow-hidden bg-black md:h-[660px] lg:h-[720px]"
+        className="relative isolate flex h-[540px] w-full items-center overflow-hidden bg-black md:h-[600px] lg:h-[640px]"
       >
         {/* Full-width auto-changing background image stack */}
         <div className="absolute inset-0 z-0" aria-hidden="true">

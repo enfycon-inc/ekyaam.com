@@ -27,9 +27,9 @@ const Footer = () => {
                   />
                 </Link>
                 <p className="mb-9 text-base leading-relaxed text-body-color dark:text-body-color-dark">
-                  Pan-India strategic partner for technical consultant hiring,
-                  Contract-to-Hire, and embedded Recruitment Process Outsourcing
-                  (RPO).
+                  Indian software development, digital marketing, IT staffing,
+                  and Recruitment Process Outsourcing (RPO) partner built for
+                  dependable business delivery.
                 </p>
                 <div className="flex items-center">
                   <a
@@ -152,26 +152,26 @@ const Footer = () => {
                 <ul>
                   <li>
                     <Link
-                      href="/#mission-vision"
+                      href="/#services"
                       className="mb-4 inline-block text-base text-body-color duration-300 hover:text-primary dark:text-body-color-dark dark:hover:text-primary"
                     >
-                      Mission &amp; Vision
+                      Software Development
                     </Link>
                   </li>
                   <li>
                     <Link
-                      href="/#engagement-models"
+                      href="/#services"
                       className="mb-4 inline-block text-base text-body-color duration-300 hover:text-primary dark:text-body-color-dark dark:hover:text-primary"
                     >
-                      Engagement Models
+                      Digital Marketing
                     </Link>
                   </li>
                   <li>
                     <Link
-                      href="/#engagement-models"
+                      href="/#services"
                       className="mb-4 inline-block text-base text-body-color duration-300 hover:text-primary dark:text-body-color-dark dark:hover:text-primary"
                     >
-                      RPO Solutions
+                      IT Staffing &amp; RPO
                     </Link>
                   </li>
                 </ul>
@@ -186,10 +186,10 @@ const Footer = () => {
                 <ul>
                   <li>
                     <Link
-                      href="/#contact"
+                      href="/#mission-vision"
                       className="mb-4 inline-block text-base text-body-color duration-300 hover:text-primary dark:text-body-color-dark dark:hover:text-primary"
                     >
-                      Hire Tech Consultants
+                      Mission &amp; Vision
                     </Link>
                   </li>
                   <li>
@@ -197,12 +197,12 @@ const Footer = () => {
                       href="/#contact"
                       className="mb-4 inline-block text-base text-body-color duration-300 hover:text-primary dark:text-body-color-dark dark:hover:text-primary"
                     >
-                      Request RPO Consultation
+                      Contact Us
                     </Link>
                   </li>
                   <li>
                     <span className="mb-4 inline-block text-base text-body-color">
-                      Pan-India Delivery Coverage
+                      Pan-India &amp; Global Delivery
                     </span>
                   </li>
                 </ul>

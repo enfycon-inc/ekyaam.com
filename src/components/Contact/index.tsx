@@ -19,27 +19,26 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="overflow-hidden py-16 md:py-20 lg:py-28">
+    <section
+      id="contact"
+      className="bg-gray-light overflow-hidden py-14 md:py-16 lg:py-20"
+    >
       <div className="container">
         <div className="-mx-4 flex flex-wrap">
           <div className="w-full px-4 lg:w-7/12 xl:w-8/12">
-            <div
-              className="mb-12 rounded-xs bg-white px-8 py-11 shadow-three dark:bg-gray-dark sm:p-[55px] lg:mb-5 lg:px-8 xl:p-[55px]"
-              data-wow-delay=".15s"
-            >
-              <h2 className="mb-3 text-2xl font-bold text-black dark:text-white sm:text-3xl lg:text-2xl xl:text-3xl">
-                Discuss Your Hiring or RPO Mandate
+            <div className="shadow-three mb-10 rounded-xs bg-white px-8 py-10 sm:p-[48px] lg:mb-0 lg:px-8 xl:p-[48px]">
+              <h2 className="mb-3 text-2xl font-bold text-black sm:text-3xl lg:text-2xl xl:text-3xl">
+                Get in Touch With Ekyaam Technology
               </h2>
-              <p className="mb-12 text-base font-medium text-body-color">
-                Share your technical consultant requirements, RPO goals, or team
-                scaling needs across India and our hiring desk will respond
+              <p className="text-body-color mb-10 text-base font-medium">
+                Share your software development project, digital marketing goal,
+                or IT staffing &amp; RPO requirement and our team will respond
                 promptly.
               </p>
               {submitted && (
-                <div className="border-primary/30 bg-primary/10 text-black mb-8 rounded-xs border px-5 py-4 text-sm font-medium">
-                  Thank you for reaching out to Ekyaam Technology. Our India
-                  hiring desk has received your inquiry and will connect with
-                  you shortly.
+                <div className="border-primary/30 bg-primary/10 mb-8 rounded-xs border px-5 py-4 text-sm font-medium text-black">
+                  Thank you for reaching out to Ekyaam Technology. Our team has
+                  received your inquiry and will connect with you shortly.
                 </div>
               )}
               <form onSubmit={handleSubmit}>
@@ -48,7 +47,7 @@ const Contact = () => {
                     <div className="mb-8">
                       <label
                         htmlFor="contact-name"
-                        className="mb-3 block text-sm font-medium text-dark dark:text-white"
+                        className="text-dark mb-3 block text-sm font-medium"
                       >
                         Your Name
                       </label>
@@ -59,7 +58,7 @@ const Contact = () => {
                         value={name}
                         onChange={(e) => setName(e.target.value)}
                         placeholder="Enter your name"
-                        className="border-stroke w-full rounded-xs border bg-[#f8f8f8] px-6 py-3 text-base text-body-color outline-hidden focus:border-primary"
+                        className="border-stroke text-body-color focus:border-primary w-full rounded-xs border bg-[#f8f8f8] px-6 py-3 text-base outline-hidden"
                       />
                     </div>
                   </div>
@@ -67,7 +66,7 @@ const Contact = () => {
                     <div className="mb-8">
                       <label
                         htmlFor="contact-email"
-                        className="mb-3 block text-sm font-medium text-dark dark:text-white"
+                        className="text-dark mb-3 block text-sm font-medium"
                       >
                         Work Email
                       </label>
@@ -78,7 +77,7 @@ const Contact = () => {
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="Enter your work email"
-                        className="border-stroke w-full rounded-xs border bg-[#f8f8f8] px-6 py-3 text-base text-body-color outline-hidden focus:border-primary"
+                        className="border-stroke text-body-color focus:border-primary w-full rounded-xs border bg-[#f8f8f8] px-6 py-3 text-base outline-hidden"
                       />
                     </div>
                   </div>
@@ -86,9 +85,9 @@ const Contact = () => {
                     <div className="mb-8">
                       <label
                         htmlFor="contact-message"
-                        className="mb-3 block text-sm font-medium text-dark dark:text-white"
+                        className="text-dark mb-3 block text-sm font-medium"
                       >
-                        Hiring Requirement
+                        Project or Hiring Requirement
                       </label>
                       <textarea
                         id="contact-message"
@@ -97,17 +96,17 @@ const Contact = () => {
                         required
                         value={message}
                         onChange={(e) => setMessage(e.target.value)}
-                        placeholder="Tell us about your engagement model (Contract, C2H, RPO, or Tech Pods), required tech stack, and work mode across India"
-                        className="border-stroke w-full resize-none rounded-xs border bg-[#f8f8f8] px-6 py-3 text-base text-body-color outline-hidden focus:border-primary"
+                        placeholder="Tell us about your requirement (Software Development, Digital Marketing, IT Staffing, or RPO)"
+                        className="border-stroke text-body-color focus:border-primary w-full resize-none rounded-xs border bg-[#f8f8f8] px-6 py-3 text-base outline-hidden"
                       ></textarea>
                     </div>
                   </div>
                   <div className="w-full px-4">
                     <button
                       type="submit"
-                      className="rounded-xs bg-primary px-9 py-4 text-base font-medium text-white shadow-submit duration-300 hover:bg-primary/90 cursor-pointer"
+                      className="bg-primary shadow-submit hover:bg-primary/90 cursor-pointer rounded-xs px-9 py-4 text-base font-medium text-white duration-300"
                     >
-                      Request Consultation
+                      Send Inquiry
                     </button>
                   </div>
                 </div>

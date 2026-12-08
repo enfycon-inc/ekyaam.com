@@ -27,12 +27,6 @@ const menuData: Menu[] = [
   },
   {
     id: 5,
-    title: "Engagement Models",
-    path: "/#engagement-models",
-    newTab: false,
-  },
-  {
-    id: 6,
     title: "Contact Us",
     path: "/#contact",
     newTab: false,

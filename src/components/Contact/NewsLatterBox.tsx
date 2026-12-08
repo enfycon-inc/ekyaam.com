@@ -1,45 +1,44 @@
 const NewsLatterBox = () => {
   return (
-    <div className="shadow-three relative z-10 rounded-xs bg-white p-8 sm:p-11 lg:p-8 xl:p-11">
+    <div className="shadow-three relative z-10 h-full rounded-xs bg-white p-8 sm:p-10 lg:p-8 xl:p-10">
       <h3 className="mb-4 text-2xl leading-tight font-bold text-black">
-        India Hiring &amp; RPO Desk
+        Business Inquiry Desk
       </h3>
       <p className="border-body-color/25 text-body-color mb-8 border-b pb-8 text-base leading-relaxed">
-        Supporting technology teams pan-India across Tier-1, Tier-2, on-site,
-        hybrid, and remote engineering environments.
+        Partner with an established Indian software company for product
+        engineering, digital growth, and pan-India hiring.
       </p>
       <div className="space-y-6">
         <div>
-          <p className="text-sm font-semibold uppercase tracking-wide text-primary">
-            Core Focus
+          <p className="text-primary text-sm font-semibold tracking-wide uppercase">
+            Core Services
           </p>
           <p className="mt-1 text-base font-medium text-black">
-            Indian Technical Consultant Hiring &amp; RPO
+            Software Development, Digital Marketing, IT Staffing &amp; RPO
           </p>
         </div>
         <div>
-          <p className="text-sm font-semibold uppercase tracking-wide text-primary">
-            Shortlist Turnaround
+          <p className="text-primary text-sm font-semibold tracking-wide uppercase">
+            Delivery Models
           </p>
           <p className="mt-1 text-base font-medium text-black">
-            48–72 Hours for Pre-Vetted Profiles
+            Fixed-Scope Projects, Monthly Retainers, Contract/C2H &amp; RPO
           </p>
         </div>
         <div>
-          <p className="text-sm font-semibold uppercase tracking-wide text-primary">
-            Engagement Models
+          <p className="text-primary text-sm font-semibold tracking-wide uppercase">
+            Coverage
           </p>
           <p className="mt-1 text-base font-medium text-black">
-            IT Contract, Contract-to-Hire, Enterprise &amp; Project RPO,
-            Dedicated Tech Pods
+            Pan-India &amp; Global Delivery (On-Site, Hybrid &amp; Remote)
           </p>
         </div>
         <div>
-          <p className="text-sm font-semibold uppercase tracking-wide text-primary">
-            Compliance
+          <p className="text-primary text-sm font-semibold tracking-wide uppercase">
+            Business Hours
           </p>
           <p className="mt-1 text-base font-medium text-black">
-            100% Indian Statutory Payroll (PF/ESI), GST &amp; BGV Ready
+            Monday – Saturday, 9:30 AM – 6:30 PM IST
           </p>
         </div>
       </div>
